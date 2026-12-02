@@ -1,0 +1,31 @@
+{
+ "id": "w050",
+ "repo": "otaku-no-shoseki",
+ "repository": "https://github.com/boku-kai/otaku-no-shoseki",
+ "title": "王鐸の書跡",
+ "writer": "王鐸",
+ "script": "",
+ "era": "明・清",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E-%E6%B8%85_%E5%82%B3%E7%8E%8B%E9%90%B8_%E8%A1%8C%E8%8D%89%E6%9B%B8_%E6%89%87%E9%A0%81-Calligraphy_MET_DP153864.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E6%98%8E-%E6%B8%85_%E5%82%B3%E7%8E%8B%E9%90%B8_%E8%A1%8C%E8%8D%89%E6%9B%B8_%E6%89%87%E9%A0%81-Calligraphy_MET_DP153864.jpg",
+   "width": 3940,
+   "height": 1909,
+   "license": "CC0",
+   "artist": "Wang Duo",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "China; Folding fan mounted as an album leaf; Calligraphy",
+   "date": "17th century or later, spurious date of 1649"
+  }
+ ],
+ "books": []
+}
